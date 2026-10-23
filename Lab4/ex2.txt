@@ -1,0 +1,4 @@
+Make an application which samples the genome in the fastfile such that 20k samples are taken above the genome. Each sample must have a length between 100 and 150 letters. In the second part of the task, actually, lets do better half the samples. These samples have to be taken uniformly across the genome. 
+
+Design or implement an application that is able to use the 20k samples in order to reconstruct the original genome. The case here is that you consider that you dont have access to the original genome. This is why this was done in two steps. You may consider that I gave you those 20k samples.
+
