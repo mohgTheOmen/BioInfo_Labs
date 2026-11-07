@@ -1,0 +1,5 @@
+Transposon. 
+
+Make an artificial DNA sequence of about 200-400 bases in length in which you simulate 3-6 elements.
+
+Implement an application to determine all transposable elements in all 3 cases.
