@@ -1,0 +1,21 @@
+Take a arbitrary DNA sequence from NCBI (Bacterial Genome). Use 5 restriction enzymes (name, recognized site and cleavage site)
+
+EcoRi   5'GAATTC    5'---G      AATTC---3'
+        3'CTTAAG    3'---CTTAA  G---5'
+BamhL   5'GGATCC    5'---G      GATCC---3'
+        3'CCTAGG    3'---CCTAGG G---5'
+Himelll 5'AAGCTT    5'---A      AGCTT--3'
+        3'TTCGAA    3'---TTTCGA A---5'
+Taql    5'TCGA      5'---T      CGA---3'
+        3'AGCT      3'---AGC    T---5'
+Haelll* 5'GGCC      5'---GG     CC---3'
+        3'CCGG      3'---CC     GG---5'
+
+Input of the implementation:
+1. Recognized seq. for each restriction enzyme
+2. The DNA seq. to be digested
+
+Output of the implementation:
+1. No of cleavages for each restriction enzymes
+2. Cleavage positions and length of fragments
+3. A simulation of the electrophoresis gel based on the no of restriction enzymes used
