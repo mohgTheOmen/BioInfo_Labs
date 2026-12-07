@@ -1,0 +1,31 @@
+S1 = AGCTAAGATC
+S2 = CGCTACAACTGGTAC
+T = CATGCTAATCCGTACTGTAACACG
+
+S1 = GTACAATGT
+S2 = AACTTGAC
+
+S1 A T C G
+A 0.33 0.33 0.33 0
+T 0.5 0 0 0.5
+C 1 0 0 0
+G 0 1 0 0
+
+S2 A T C G
+A 0.33 0 0.66 0
+T 0 0.5 0 0.5
+C 0 1 0 0
+G 1 0 0 0
+
+T = AACTGCA
+
+* A C G T
+A 
+C
+G
+T
+
+A -> A: log2(0.33/0.33) = 0
+A -> C: log2(0.33/0.66) = -1
+A -> G: log2(0/0) = 0
+A -> T: log2(0.33/0) = 

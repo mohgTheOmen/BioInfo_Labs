@@ -1,0 +1,3 @@
+Design a software application which considers 2 inputs: one fasta file containing bacterial genome and a set of examples that are used in a machine learning to detect novel functional structures over the genome. 
+The set of examples may be either sequences from the exon-intorn border or intron-exon border.
+Your application must show a chart representing the scores for each sliding window over the genome.
